@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TIF Mation - HUMANIKA Yudharta</title>
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav>
+          <div class="logo"><img src="/assets/img/humanika.png" alt="logo" />TIF Mation</div>
+          <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#activities">Kegiatan</a></li>
+            <li><a href="#calendar">Kalender</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+          <button class="mobile-menu">☰</button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <section class="hero" id="home">
+          <h1>Selamat Datang di TIF Mation</h1>
+          <p>Temukan berbagai kegiatan menarik di Himpunan Mahasiswa Teknik Informatika Universitas Yudharta Pasuruan.</p>
+        </section>
+
+        <section class="highlights">
+          <div class="container">
+            <h2>🌟 Sorotan Kegiatan</h2>
+            <div class="carousel-container">
+              <div class="carousel" id="carousel">
+                <div class="carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('/assets/img/diesnat.webp')">
+                  <div class="carousel-content">
+                    <h3>Diesnatalis HUMANIKA 2024</h3>
+                    <p>Perayaan dalam rangka Hari Ulang Tahun Berdirinya Teknik Informatika</p>
+                  </div>
+                </div>
+                <div class="carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('/assets/img/workshop-ui.png')">
+                  <div class="carousel-content">
+                    <h3>Workshop UI UX</h3>
+                    <p>Belajar dan Praktek UI UX langsung dari ahlinya</p>
+                  </div>
+                </div>
+                <div class="carousel-item" style="background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('/assets/img/workshop-flutter2.jpg')">
+                  <div class="carousel-content">
+                    <h3>Workshop Flutter</h3>
+                    <p>Belajar dan Praktek Flutter langsung dari ahlinya</p>
+                  </div>
+                </div>
+              </div>
+              <button class="carousel-nav carousel-prev">‹</button>
+              <button class="carousel-nav carousel-next">›</button>
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+
+            <!-- Video Highlight Section -->
+            <div class="video-highlight">
+              <h3>🎥 Video Sorotan Kegiatan Kampus</h3>
+              <div class="video-container">
+                <iframe
+                  width="100%"
+                  height="400"
+                  src="https://www.youtube.com/embed/s_M8TIr1k0M"
+                  title="Sorotan Kegiatan Kampus"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowfullscreen
+                >
+                </iframe>
+              </div>
+              <p class="video-description">Tonton video sorotan kegiatan menarik di kampus kami yang telah berlangsung sebelumnya!</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="activities">
+          <div class="filters">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="akademik">Akademik</button>
+            <button class="filter-btn" data-filter="budaya">Budaya</button>
+            <button class="filter-btn" data-filter="olahraga">Olahraga</button>
+            <button class="filter-btn" data-filter="teknologi">Teknologi</button>
+            <button class="filter-btn" data-filter="sosial">Sosial</button>
+          </div>
+
+          <div class="activities-grid" id="activitiesGrid">
+            <!-- Activities will be populated by JavaScript -->
+          </div>
+        </section>
+
+        <!-- Statistics Section -->
+        <section class="statistics">
+          <div class="container">
+            <h2>📊 Statistik TIF Mation</h2>
+            <div class="stats-grid">
+              <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-number">424</div>
+                <div class="stat-label">Mahasiswa Informatika</div>
+                <div class="stat-bar">
+                  <div class="stat-progress" style="width: 100%"></div>
+                </div>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <div class="stat-number">75%</div>
+                <div class="stat-label">Keberhasilan Kegiatan</div>
+                <div class="stat-bar">
+                  <div class="stat-progress" style="width: 75%"></div>
+                </div>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-icon">🎯</div>
+                <div class="stat-number">24</div>
+                <div class="stat-label">Total Kegiatan</div>
+                <div class="stat-bar">
+                  <div class="stat-progress" style="width: 80%"></div>
+                </div>
+              </div>
+
+              <div class="stat-card">
+                <div class="stat-icon">👨‍💼</div>
+                <div class="stat-number">15</div>
+                <div class="stat-label">Pengurus Aktif</div>
+                <div class="stat-bar">
+                  <div class="stat-progress" style="width: 60%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stats-chart">
+              <h3>📈 Grafik Keberhasilan Kegiatan</h3>
+              <div class="chart-container">
+                <div class="chart-bar">
+                  <div class="chart-label">Akademik</div>
+                  <div class="chart-progress">
+                    <div class="chart-fill" style="width: 85%">85%</div>
+                  </div>
+                </div>
+                <div class="chart-bar">
+                  <div class="chart-label">Teknologi</div>
+                  <div class="chart-progress">
+                    <div class="chart-fill" style="width: 90%">90%</div>
+                  </div>
+                </div>
+                <div class="chart-bar">
+                  <div class="chart-label">Budaya</div>
+                  <div class="chart-progress">
+                    <div class="chart-fill" style="width: 70%">70%</div>
+                  </div>
+                </div>
+                <div class="chart-bar">
+                  <div class="chart-label">Olahraga</div>
+                  <div class="chart-progress">
+                    <div class="chart-fill" style="width: 65%">65%</div>
+                  </div>
+                </div>
+                <div class="chart-bar">
+                  <div class="chart-label">Sosial</div>
+                  <div class="chart-progress">
+                    <div class="chart-fill" style="width: 80%">80%</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Kontak Kami</h3>
+            <p>📧 humanika@yudharta.ac.id</p>
+            <p>📞 +62 896 5486 4884</p>
+            <p>
+              📍 Fakultas Teknik Gedung UUD 1945 <br />
+              Universitas Yudharta Pasuruan.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Media Sosial</h3>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">YouTube</a>
+          </div>
+          <div class="footer-section">
+            <h3>Informasi</h3>
+            <a href="#">Tentang Kami</a>
+            <a href="#">Panduan Mahasiswa</a>
+            <a href="#">FAQ</a>
+            <a href="#">Kebijakan Privasi</a>
+          </div>
+        </div>
+        <p>&copy; 2025 TIF Mation HUMANIKA Yudharta. Semua hak cipta dilindungi.</p>
+      </div>
+    </footer>
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>
